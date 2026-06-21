@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "repository": {
     "type": "git",
-    "url": "git@github.com:dominicbarnes/koa-handlebars.git"
+    "url": "git+https://github.com/dominicbarnes/koa-handlebars.git"
   },
   "dependencies": {
     "chalk": "^0.5.1",
